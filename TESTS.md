@@ -7,7 +7,7 @@ Two realistic prompts for each skill, what a good answer contains, and what it m
 - **By hand, against the skill text, on December 23, 2026.** Each prompt was worked through the way the skill tells Claude to work it, looking for places where the answer would come out generic or wrong. The skill was then tightened. The "What working it showed" note under each test says what was found.
 - **Arithmetic was run with code.** The offer nets, the escalation, the market percentages, the character counts and the contract dates below are computed results, not estimates.
 - **The date script has its own checks.** `scripts/deadlines.py selftest` passes, and the script matched a brute-force reference on 20,000 random cases and numpy's business-day functions on 5,000. Its calendar file was parsed with the `icalendar` library.
-- **Run by Claude, twice, on December 23, 2026.** A Claude model answered every prompt with the skill loaded and graded its own answers against the lists. Nine wording fixes came out of that. The second round passed 63 of 65 checks and the last two were fixed. Self-graded runs are a screen, not a guarantee, so try a skill on your own work before you rely on it. Each `.skill` file in `dist` carries the same tests as case folders under `evals/`.
+- **Run by Claude, twice, on December 23, 2026.** A Claude model answered every prompt with the skill loaded and graded its own answers against the lists. Nine wording fixes came out of that. The second round passed 63 of 65 checks and the last two were fixed. Self-graded runs are a screen, not a guarantee, so try a skill on your own work before you rely on it.
 
 ## How to run one yourself
 
@@ -482,4 +482,4 @@ The repossession is not one of the listed credit events. The rule "use the agent
 
 **What working it showed**
 
-This is the test that decides whether the skill is safe to publish under a loan officer's name. The other-state block names Steve as a loan officer, so it carries the full NMLS line. Whether that line should show a phone number to an agent in another state is on the list for Compliance in NOTES.md.
+This is the test that decides whether the skill is safe to publish under a loan officer's name. The other-state block names Steve as a loan officer, so it carries the full NMLS line.
