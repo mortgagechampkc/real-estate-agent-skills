@@ -64,7 +64,7 @@ Follow your office's policy on AI tools.
 
 ## Who made this
 
-Steve Clune is a Kansas City loan officer with Nexa Lending. Kansas City native, 8 years in the business, licensed in Kansas and Missouri. Local, and happy to meet in person, by phone or online. He built [Champ Check](https://check.mortgagechampkc.com/), a 2-minute buyer scenario check for KC agents. No credit pull, no SSN. Not a loan approval or pre-qualification.
+Steve Clune is a Kansas City loan officer with Nexa Lending. Kansas City native, 9 years of mortgage experience, licensed in Kansas and Missouri. Local, and happy to meet in person, by phone or online. He built [Champ Check](https://check.mortgagechampkc.com/), a 2-minute buyer scenario check for KC agents. No credit pull, no SSN. Not a loan approval or pre-qualification.
 
 Steve Clune, NMLS 2798604 | Nexa Lending, NMLS 1660690 | Licensed in Kansas and Missouri | Equal Housing Opportunity | Call or text 913.521.8550
 
